@@ -1,0 +1,25 @@
+{
+  "source": "gemini",
+  "variant": "full",
+  "seed": 42,
+  "base_model": "Qwen/Qwen3-8B",
+  "base_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "train_sha256": "a31a48bcb4edaaac71f7c1ca3cb59145283b735cd016a538b02b650248f5613e",
+  "val_sha256": "2420b227c1a70c8859146646a1c281254636e1301c25bc103cdf779a98fe1c62",
+  "train_rows": 4625,
+  "val_rows": 267,
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "peak_memory_gib": 8.18,
+  "train_seconds": 6430,
+  "train_loss": 0.5066283061586577,
+  "val_loss": 0.4870665967464447,
+  "steps": 580,
+  "versions": {
+    "torch": "2.14.0+cu126",
+    "transformers": "5.17.0",
+    "peft": "0.21.0",
+    "trl": "1.14.0",
+    "bitsandbytes": "0.50.2",
+    "datasets": "5.0.1"
+  }
+}

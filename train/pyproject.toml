@@ -1,0 +1,40 @@
+[project]
+name = "train"
+version = "0.1.0"
+description = "QLoRA training of the student judges"
+requires-python = "==3.12.*"
+dependencies = [
+    "transformers",
+    "peft",
+    "trl",
+    "datasets",
+    "accelerate",
+    "bitsandbytes",
+]
+
+# Only the source of torch depends on the GPU:
+#   AMD:    uv sync --extra rocm
+#   NVIDIA: uv sync --extra cuda
+[project.optional-dependencies]
+rocm = ["torch==2.14.0", "triton-rocm"]
+cuda = ["torch==2.14.0"]
+
+[tool.uv]
+conflicts = [[{ extra = "rocm" }, { extra = "cuda" }]]
+
+[tool.uv.sources]
+torch = [
+    { index = "pytorch-rocm", extra = "rocm" },
+    { index = "pytorch-cu126", extra = "cuda" },
+]
+triton-rocm = { index = "pytorch-rocm", extra = "rocm" }
+
+[[tool.uv.index]]
+name = "pytorch-rocm"
+url = "https://download.pytorch.org/whl/rocm7.2"
+explicit = true
+
+[[tool.uv.index]]
+name = "pytorch-cu126"
+url = "https://download.pytorch.org/whl/cu126"
+explicit = true

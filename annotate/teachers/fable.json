@@ -1,0 +1,5 @@
+{
+  "backend": "claude",
+  "model": "claude-fable-5-1",
+  "effort": "medium"
+}

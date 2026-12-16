@@ -1,0 +1,20 @@
+[project]
+name = "analysis"
+version = "0.1.0"
+description = "Metrics and statistical tests of the hallucination judges"
+requires-python = "==3.12.*"
+dependencies = [
+    "numpy",
+    "scipy",
+    "statsmodels",
+]
+
+[dependency-groups]
+dev = ["pytest", "scikit-learn"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

@@ -1,0 +1,23 @@
+# Environments and build output
+.venv/
+__pycache__/
+.pytest_cache/
+target/
+
+# Original dataset, fetched by data/download.sh
+data/raw/
+
+# Rebuilt by prepare/; the id lists and stats stay versioned
+data/dataset/*.jsonl
+
+# Rebuilt by annotate/cmd/trainset and annotate/cmd/evalset
+data/trainsets/
+data/evalsets/
+
+# llama.cpp build and teacher weights, from annotate/open_teachers/setup.sh
+annotate/.llama/
+
+# Trained students; only their training.json is versioned
+models/**/adapter/
+models/**/checkpoints/
+/models.zip

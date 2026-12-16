@@ -1,0 +1,25 @@
+{
+  "source": "sol",
+  "variant": "full",
+  "seed": 42,
+  "base_model": "Qwen/Qwen3-8B",
+  "base_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "train_sha256": "49f6565ea045ad7f6615d42872308d27438adaf8a63afc98bc89ec7e5b5af03e",
+  "val_sha256": "9475c4b5e87b742cc7aba4495af068927e1e0bbd11368df3d886db83d814c5b4",
+  "train_rows": 4625,
+  "val_rows": 267,
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "peak_memory_gib": 8.65,
+  "train_seconds": 7505,
+  "train_loss": 0.5429530982313485,
+  "val_loss": 0.517698347568512,
+  "steps": 580,
+  "versions": {
+    "torch": "2.14.0+cu126",
+    "transformers": "5.17.0",
+    "peft": "0.21.0",
+    "trl": "1.14.0",
+    "bitsandbytes": "0.50.2",
+    "datasets": "5.0.1"
+  }
+}

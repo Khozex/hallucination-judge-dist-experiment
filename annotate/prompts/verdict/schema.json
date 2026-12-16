@@ -1,0 +1,8 @@
+{
+  "type": "object",
+  "properties": {
+    "is_hallucinated": { "type": "boolean" }
+  },
+  "required": ["is_hallucinated"],
+  "additionalProperties": false
+}

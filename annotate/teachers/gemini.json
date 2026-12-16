@@ -1,0 +1,5 @@
+{
+  "backend": "agy",
+  "model": "gemini-3.8-flash-medium",
+  "effort": "medium"
+}

@@ -1,0 +1,14 @@
+{
+  "test": {
+    "total": 875,
+    "hallucinated": 160,
+    "clean": 715,
+    "dropped_quality": 25
+  },
+  "train": {
+    "total": 4892,
+    "hallucinated": 1546,
+    "clean": 3346,
+    "dropped_quality": 142
+  }
+}

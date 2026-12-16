@@ -1,0 +1,17 @@
+{
+  "backend": "llama",
+  "model": "Muse-Glimmer-30B",
+  "weights_repo": "meta-models/Muse-Glimmer-30B",
+  "weights_rev": "cec94fcfd6512f2cfe708138c32533b346ea4f69",
+  "gguf": "Muse-Glimmer-30B-KQuant-17GB-Q4_K_M.gguf",
+  "gguf_source": "meta-models/Muse-Glimmer-30B-GGUF@b44f1072cf75e918a1b82a3a17b45c4389b076e7, published by Meta",
+  "gguf_sha256": "4cc57c0f51040a226e5a72cc47b7613f7772950e460a665f7083de89f183f60e",
+  "quant": "Q4_K_M",
+  "effort": "medium",
+  "chat_template_kwargs": {
+    "reasoning_strength": "medium"
+  },
+  "prompt_must_contain": "Reasoning strength: medium.",
+  "think_end": "<|start|>assistant to=user<|message|>",
+  "answer_prefix": ""
+}

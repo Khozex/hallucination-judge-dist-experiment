@@ -1,0 +1,24 @@
+{
+  "type": "object",
+  "properties": {
+    "rationale": { "type": "string" },
+    "spans": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "text": { "type": "string" },
+          "type": { "type": "string", "enum": ["conflict", "baseless"] },
+          "severity": { "type": "string", "enum": ["evident", "subtle"] },
+          "explanation": { "type": "string" }
+        },
+        "required": ["text", "type", "severity", "explanation"],
+        "additionalProperties": false
+      }
+    },
+    "is_hallucinated": { "type": "boolean" },
+    "hallucination_probability": { "type": "number", "minimum": 0, "maximum": 1 }
+  },
+  "required": ["rationale", "spans", "is_hallucinated", "hallucination_probability"],
+  "additionalProperties": false
+}

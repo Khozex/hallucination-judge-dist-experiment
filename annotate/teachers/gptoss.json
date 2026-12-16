@@ -1,0 +1,18 @@
+{
+  "backend": "llama",
+  "model": "gpt-oss-20b",
+  "weights_repo": "openai/gpt-oss-20b",
+  "weights_rev": "6cee5e81ee83917806bbde320786a8fb61efebee",
+  "gguf": "gpt-oss-20b-MXFP4.gguf",
+  "gguf_source": "converted by us with convert_hf_to_gguf.py, which keeps the native MXFP4",
+  "gguf_sha256": "1156ab12ab1ff84cb8c5e1bb102e4bb4118d528e4db7870a6822feafefd2a3a4",
+  "quant": "MXFP4",
+  "effort": "medium",
+  "chat_template_kwargs": {
+    "reasoning_effort": "medium"
+  },
+  "prompt_must_contain": "Reasoning: medium",
+  "think_end": "<|end|>",
+  "answer_prefix": "<|start|>assistant<|channel|>final<|message|>",
+  "pin_date": "2026-10-22"
+}
