@@ -22,7 +22,7 @@ subset of [RAGTruth](https://github.com/ParticleMedia/RAGTruth).
 | `prepare/` | Builds the binary train and test splits (Rust) |
 | `annotate/` | Runs the teachers and builds the training and test inputs (Go) |
 | `train/` | Trains the students with QLoRA (Python) |
-| `models/` | Training record of each of the 51 students |
+| `models/` | Training record of each of the 51 students, and checksums of their [weights](#6-run-the-students-on-the-test-split) |
 | `evaluate/` | Runs the students on the test split (Python) |
 | `analysis/` | Metrics, statistical tests, and result tables (Python) |
 
@@ -211,7 +211,16 @@ losses, and the library versions. Training again replaces the file.
 ## 6. Run the students on the test split
 
 Uses the same environment as the training and needs the trained students in
-`models/<source>/<variant>/seed<seed>/adapter/`.
+`models/<source>/<variant>/seed<seed>/adapter/`. To use the 51 students of the
+experiment instead of training new ones, download
+[`models.zip`](https://drive.google.com/file/d/1r-ufur5MSV_MOmzSvFv1BWKRIXXmrpbT/view)
+(3.4 GB), then extract and check it at the root of the repository:
+
+```bash
+echo "61ab47b5404cea8d1157c97b4dbe949fdc68788cc2036d94439aba4a57cd76f3  models.zip" | sha256sum --check
+unzip -o models.zip
+(cd models && sha256sum --check --quiet adapters.sha256)
+```
 
 ```bash
 mv data/answers data/answers.original
