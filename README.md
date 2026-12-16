@@ -244,3 +244,10 @@ The tests of the answer parser need no GPU:
 ```bash
 cd evaluate && PYTHONPATH=. uv run --no-project --with pytest pytest
 ```
+
+## License
+
+The code and the data collected in the experiment are under the [MIT License](LICENSE).
+The human labels, the response ids, and the passages quoted in the judges' answers
+come from [RAGTruth](https://github.com/ParticleMedia/RAGTruth), also under the MIT
+License ([notice](data/RAGTRUTH_LICENSE)).
